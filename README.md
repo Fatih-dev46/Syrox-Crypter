@@ -1,7 +1,7 @@
 # Syrox Crypter
 
 A simple command-line file encryption and decryption tool written in Python using only the standard library (`os`, `sys`). It encrypts or decrypts single files or all eligible files in the current directory using a repeating-key XOR cipher.
-
+Note: I created this for self-improvement. It may prove insufficient for actual use.
 ## Features
 
 - **Encrypt a file:** Encrypts a target file into `<filename>.enc` and removes the original file.
