@@ -1,6 +1,6 @@
 import os
 import sys
-KEY = "x9!K?mP2=zL7aQ4"
+KEY = "k9!P#m4@R*x7$W^z2&L(n5)Q_v8%T+y1!B~c6-H=j3?D/g0;F:s9#M$a4^K&p2!Zu7@Y*e3$N^q8&V(w5)X_r1%J+t4!C~z9-G=h6?S/d2;B:f0#L$k8^P&o3*M(i7)An2_W%b9+E!v4~F-x8=Q?y5/H;c1:R#g6$T^p0&K(z3)J_m7%D+l2!S~w9-A=o4?Ze6/U;d1:G#t8$B^r3&Y(q7)P_s0%C+k5!M~n2-V=f9?L/h4;W:j8#X$z1^N&a6*Q"
 KEY_BYTE = KEY.encode("utf-8")
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 def encrypt_file(file_name: str) -> None:
